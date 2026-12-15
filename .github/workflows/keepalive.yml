@@ -32,7 +32,7 @@ jobs:
         run: echo "Keepalive ping sent at $(date)"
 
       - name: Checkout for activity ping
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Monthly activity commit
         run: |
